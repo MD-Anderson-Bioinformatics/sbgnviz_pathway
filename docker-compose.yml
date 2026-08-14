@@ -30,6 +30,6 @@ services:
       args:
         # Release tag for https://github.com/MD-Anderson-Bioinformatics/sbgnviz.js
         SBGNVIZ_RELEASE: ${SBGNVIZ_RELEASE:-xpedite-main}
-    image: pathwaysviz:${TAG:-latest}
+    image: ${REGISTRY:-pathways}/pathwaysviz:${TAG:-latest}
     container_name: xpedite_pathways
     restart: never
